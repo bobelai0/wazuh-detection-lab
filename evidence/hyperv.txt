@@ -1,0 +1,32 @@
+Hyper-V provisioning excerpts | Windows host
+Host names, paths and identifiers omitted. VM state Off was captured before starting the server.
+
+VMName     : LAB-SIEM
+SwitchName : DetectLab
+VMName     : LAB-WIN
+SwitchName : DetectLab
+Name     State Generation MemoryStartup ProcessorCount
+LAB-SIEM   Off          2    8589934592              4
+LAB-WIN    Off          2    6442450944              4
+VhdType        Size FileSize Path
+Dynamic 53687091200  4194304
+Dynamic 85899345920  4194304
+Name       : DetectLab
+SwitchType : Internal
+AddressFamily Forwarding
+         IPv6   Disabled
+         IPv4   Disabled
+Name   : LAB-SIEM
+State  : Running
+Status : Operating normally
+
+Host to Ubuntu installer | ICMP only
+
+Pinging 192.168.77.10 with 32 bytes of data:
+Reply from 192.168.77.10: bytes=32 time<1ms TTL=64
+Reply from 192.168.77.10: bytes=32 time<1ms TTL=64
+
+Ping statistics for 192.168.77.10:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms

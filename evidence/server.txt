@@ -1,0 +1,33 @@
+Installed Ubuntu guest | route checks use documentation addresses
+04:01:46 AM UTC
+lab-siem
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+192.168.77.0/24 dev eth0 proto kernel scope link src 192.168.77.10
+fe80::/64 dev eth0 proto kernel metric 256 pref medium
+RTNETLINK answers: Network is unreachable
+RTNETLINK answers: Network is unreachable
+filebeat	7.10.2-2
+wazuh-dashboard	4.14.12-1
+wazuh-indexer	4.14.12-1
+wazuh-manager	4.14.12-1
+wazuh-manager active
+wazuh-indexer active
+filebeat active
+wazuh-dashboard active
+04:01:46 wazuh-analysisd: INFO: Rule tree threshold 'analysisd.rule_tree_memory_warning' set to 59036576 nodes: 25% of 7206 MiB of physical memory, 32 bytes per node.
+Configuration test exit code 0
+    <logall_json>no</logall_json>
+    handshake... OK
+    TLS version: TLSv1.2
+    dial up... OK
+  talk to server... OK
+  version: 7.10.2
+03:55:04 INFO: Installation finished.
+
+Host HTTPS check | dashboard public key pinned using the guest certificate
+200 https://192.168.77.10/app/login
+
+Hyper-V checkpoint before custom rules
+VMName       : LAB-SIEM
+Name         : CleanWazuh
+SnapshotType : Standard

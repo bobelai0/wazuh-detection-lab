@@ -1,0 +1,17 @@
+Record,Event,Decoder,ExpectedLabID,ObservedID,Level,Pass
+801,1,windows_eventchannel,100000,100000,7,True
+802,13,windows_eventchannel,100001,100001,8,True
+803,1,windows_eventchannel,100002,100002,8,True
+804,4720,windows_eventchannel,100003,100003,6,True
+805,1,windows_eventchannel,100004,100004,4,True
+806,1,windows_eventchannel,100005,100005,8,True
+807,1102,windows_eventchannel,100006,100006,12,True
+808,10,windows_eventchannel,100007,100007,12,True
+809,1,windows_eventchannel,none,none,,True
+810,13,windows_eventchannel,none,none,,True
+811,1,windows_eventchannel,none,none,,True
+812,4722,windows_eventchannel,none,60109,8,True
+813,1,windows_eventchannel,none,none,,True
+814,1,windows_eventchannel,none,none,,True
+815,4624,windows_eventchannel,none,67022,3,True
+816,10,windows_eventchannel,none,none,,True
